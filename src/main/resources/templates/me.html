@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+
+<h2 th:if="${user == 'Guest'}">You are not logged in.</h2>
+
+<h2 th:if="${user != 'Guest'}">
+    Logged in as: <span th:text="${user}"></span>
+</h2>
+
+<br>
+
+<a href="/login">Go to Login</a>
+&nbsp;|&nbsp;
+<a href="/logout">Logout</a>
+&nbsp;|&nbsp;
+<a href="/">Home</a>
+
+</body>
+</html>

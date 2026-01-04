@@ -1,0 +1,14 @@
+
+<div th:if="${error}" style="color:red;"><p th:text="${error}"></p></div>
+<div th:if="${success}" style="color:green;"><p th:text="${success}"></p></div>
+<div th:if="${info}" style="color:blue;"><p th:text="${info}"></p></div>
+
+<form action="/verify" method="post">
+    <input type="hidden" name="email" th:value="${email}">
+    <label>Enter verification code:</label>
+    <input type="text" name="code" required>
+    <button type="submit">Verify</button>
+</form>
+
+
+
